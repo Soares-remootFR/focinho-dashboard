@@ -8,7 +8,7 @@ Painel interativo de vendas de uma loja online de produtos pet, a Focinho. Ele c
 
 É uma página HTML única (HTML, CSS e JavaScript, com gráficos em Chart.js), sem servidor e sem etapa de build. Foi construída em conversa com o Claude, e este documento conta o caminho, do problema ao resultado.
 
-**Demonstração:** `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/` (troque pelo endereço do seu repositório depois de ativar o GitHub Pages)
+**Demonstração:** `https://soares-remootfr.github.io/focinho-dashboard/`
 
 ---
 
